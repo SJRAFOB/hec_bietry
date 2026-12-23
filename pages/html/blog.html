@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - HEC Business School</title>
+    <meta name="description" content="Le blog de HEC Abidjan Biétry : vie scolaire, événements, soirées, santé et solidarité, orientation. Toute l'actualité du campus.">
+    <meta name="theme-color" content="#0b1f4d">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="HEC Business School Biétry">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Blog - HEC Business School">
+    <meta property="og:description" content="Le blog de HEC Abidjan Biétry : vie scolaire, événements, soirées, santé et solidarité, orientation. Toute l'actualité du campus.">
+    <link rel="icon" type="image/png" href="../../media/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/blog.css">
+    <script src="../js/menu.js" defer></script>
+    <script src="../js/blog.js" defer></script>
+</head>
+<body>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+    <header>
+        <div class="prem">
+            <span>Envie de nous rejoindre ?</span>
+            <a href="admissions.html">Déposer ma candidature</a>
+        </div>
+
+        <nav>
+            <p class="logo">
+                <a href="../../index.html">
+                    <img src="../../media/logo-hec-bietry.webp" alt="HEC Business School Biétry, retour à l'accueil">
+                </a>
+            </p>
+
+            <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="menu" id="menu">
+                <h3>HEC BUSINESS SCHOOL</h3>
+                <ul>
+                    <li><a href="uni.html">L'université</a></li>
+                    <li><a href="campus.html">Campus</a></li>
+                    <li><a href="formation.html">Formation</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="log">
+                <a href="connexion.html"><img src="../../media/avatar.jpg" alt="Se connecter" height="50" width="50"></a>
+            </div>
+        </nav>
+    </header>
+    <div id="contenu"></div>
+
+        <section class="blog-hero">
+        <p class="blog-hero__sur">Actualités du campus</p>
+        <h1>Le blog de HEC Biétry</h1>
+        <p>Vie scolaire, événements et moments partagés : suivez ce qui fait vivre notre campus au quotidien.</p>
+        <div class="blog-hero__reseaux">
+            <a class="btn btn-clair" href="https://www.instagram.com/hec.bietry/" target="_blank" rel="noopener">Instagram</a>
+            <a class="btn btn-clair" href="https://www.tiktok.com/@hec.bietry" target="_blank" rel="noopener">TikTok</a>
+            <a class="btn btn-clair" href="https://www.facebook.com/hecabidjanci" target="_blank" rel="noopener">Facebook</a>
+        </div>
+    </section>
+
+    <section class="bloc blog-une">
+        <p class="surtitre">À la une</p>
+        <article class="une">
+            <a class="une__visuel" href="https://www.tiktok.com/@hec.bietry/video/7707744467633179905" target="_blank" rel="noopener"><img src="../../media/social/soutenances-2026.webp" alt="Étudiants en toge lors des soutenances de HEC Biétry"></a>
+            <div class="une__texte">
+                <p class="post__meta"><span class="post__cat post__cat--scolaire">Vie scolaire</span><time datetime="2026-11-13">13 novembre 2026</time></p>
+                <h2>Soutenances 2026 : un avenir qui se dessine</h2>
+                <p>Un moment fort, une étape franchie ! Retour en images sur quelques instants de nos soutenances à HEC Abidjan Biétry. Entre travail, détermination, partage et émotion, nos étudiants ont brillamment défendu le fruit de leur travail.</p>
+                <p>HEC Abidjan Biétry, l’excellence au service de votre avenir. Informations et inscriptions : <a href="tel:+2250709746755">07 09 74 67 55</a>.</p>
+                <a class="btn btn-rouge" href="https://www.tiktok.com/@hec.bietry/video/7707744467633179905" target="_blank" rel="noopener">Voir la vidéo</a>
+            </div>
+        </article>
+    </section>
+
+    <section class="bande">
+        <div class="bloc">
+            <p class="surtitre">Toute l'actualité</p>
+            <h2>Vie du campus</h2>
+            <div class="filtres" role="group" aria-label="Filtrer les articles">
+                <button type="button" class="filtre actif" data-filtre="tout">Tout</button>
+                <button type="button" class="filtre" data-filtre="scolaire">Vie scolaire</button>
+                <button type="button" class="filtre" data-filtre="extra">Extra-scolaire</button>
+                <button type="button" class="filtre" data-filtre="sante">Santé et solidarité</button>
+                <button type="button" class="filtre" data-filtre="orientation">Orientation</button>
+            </div>
+            <div class="posts">
+            <!--BLOG_DB-->
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7707349613728042261" target="_blank" rel="noopener"><img src="../../media/social/looks-semaine.webp" alt="Deux étudiantes devant la piscine du campus" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-11-12">12 novembre 2026</time></p>
+                    <h3>Quel look préférez-vous ?</h3>
+                    <p>Styles différents, certains optent pour la simplicité, d'autres pour des looks plus atypiques. Alors, pour vous, qui s'habille le mieux ?</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7707349613728042261" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7706653204053757205" target="_blank" rel="noopener"><img src="../../media/social/questions-surprises.webp" alt="Étudiants de HEC Biétry dans le hall du campus" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-11-10">10 novembre 2026</time></p>
+                    <h3>Questions surprises sur le campus</h3>
+                    <p>Questions surprises, réponses spontanées : nos étudiants se sont prêtés au jeu devant la caméra, dans la bonne humeur. Et vous, que répondriez-vous ?</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7706653204053757205" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7705515918394182933" target="_blank" rel="noopener"><img src="../../media/social/anciens-nouveaux-foot.webp" alt="Une étudiante sur le terrain de football du campus" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-11-07">7 novembre 2026</time></p>
+                    <h3>Anciens contre nouveaux : le terrain a parlé</h3>
+                    <p>Un match de football entre les anciens et les nouveaux étudiants pour fêter la rentrée sportivement. Qui a pris le dessus ? Le terrain a parlé !</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7705515918394182933" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel post__visuel--emoji" href="https://www.tiktok.com/@hec.bietry/video/7704288320980978964" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><span>🎃</span></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-11-04">4 novembre 2026</time></p>
+                    <h3>Halloween à HEC Biétry</h3>
+                    <p>Ambiance, déguisements et frissons : nos étudiants ont mis le feu au campus lors d’une soirée qui restera gravée. HEC Biétry, bien plus qu’une école, une expérience.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7704288320980978964" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="sante">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7702166182400363782" target="_blank" rel="noopener"><img src="../../media/social/octobre-rose-ruban.webp" alt="Ruban rose d’Octobre rose" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--sante">Santé et solidarité</span><time datetime="2026-10-29">29 octobre 2026</time></p>
+                    <h3>Octobre rose : sensibiliser, prévenir, soutenir</h3>
+                    <p>Retour en images sur notre événement Octobre rose : ensemble, sensibilisons, prévenons et soutenons toutes les femmes, parce que la prévention sauve des vies. Dans le réseau HEC Abidjan, la journée du 30 octobre a aussi réuni yoga, conférence, dépistage et cocktail.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7702166182400363782" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7699969336726932737" target="_blank" rel="noopener"><img src="../../media/social/podcast-invitee.webp" alt="Tournage du podcast HEC Abidjan Biétry" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-10-23">23 octobre 2026</time></p>
+                    <h3>Le podcast HEC Abidjan Biétry est lancé</h3>
+                    <p>Parcours, expériences et souvenirs de ceux qui ont fait leur chemin à HEC Abidjan : des témoignages inspirants et des conseils précieux de nos alumni, dans un nouveau rendez-vous animé par Mme Jennifer MONIN.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7699969336726932737" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="scolaire">
+                <a class="post__visuel post__visuel--emoji" href="https://www.tiktok.com/@hec.bietry/video/7699910773727825158" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><span>🎓</span></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--scolaire">Vie scolaire</span><time datetime="2026-10-23">23 octobre 2026</time></p>
+                    <h3>Soutenances 2026 : les Master 2</h3>
+                    <p>Graduation et diplôme en poche : retour sur les soutenances de nos étudiants de Master 2.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7699910773727825158" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7699135267529280788" target="_blank" rel="noopener"><img src="../../media/social/podcast-cheade.webp" alt="Visuel du podcast HEC Abidjan Biétry" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-10-21">21 octobre 2026</time></p>
+                    <h3>Un extrait du podcast avec Madame CHEADE HASNA'A</h3>
+                    <p>Un extrait, une expérience, des idées à partager : découvrez un aperçu de notre podcast avec Madame CHEADE HASNA'A.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7699135267529280788" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="scolaire">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7698639677200534804" target="_blank" rel="noopener"><img src="../../media/social/rentree-2026.webp" alt="Une étudiante lors de la rentrée universitaire" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--scolaire">Vie scolaire</span><time datetime="2026-10-20">20 octobre 2026</time></p>
+                    <h3>La rentrée universitaire 2026</h3>
+                    <p>Retour sur la rentrée à HEC Abidjan Biétry : une nouvelle année commence pour nos étudiants. Pour les informations et les inscriptions : 07 09 74 67 55.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7698639677200534804" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="sante">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7697650938181438728" target="_blank" rel="noopener"><img src="../../media/social/octobre-rose-mains.webp" alt="Illustration d'Octobre rose" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--sante">Santé et solidarité</span><time datetime="2026-10-17">17 octobre 2026</time></p>
+                    <h3>Octobre rose : ensemble, luttons contre le cancer du sein</h3>
+                    <p>Parce que chaque vie compte, sensibilisons-nous au dépistage précoce du cancer du sein.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7697650938181438728" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="orientation">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7683562541414386952" target="_blank" rel="noopener"><img src="../../media/social/choix-avenir.webp" alt="Un étudiant de HEC Biétry" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--orientation">Orientation</span><time datetime="2026-09-09">9 septembre 2026</time></p>
+                    <h3>Ton avenir commence par le bon choix</h3>
+                    <p>À HEC Abidjan, nous ne formons pas seulement des étudiants : nous préparons les professionnels, managers et entrepreneurs de demain, avec des formations adaptées aux métiers d’aujourd’hui et de demain.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7683562541414386952" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="scolaire">
+                <a class="post__visuel post__visuel--emoji" href="https://www.tiktok.com/@hec.bietry/video/7675736734650469640" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><span>🎓</span></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--scolaire">Vie scolaire</span><time datetime="2026-08-19">19 août 2026</time></p>
+                    <h3>Bravo à nos diplômés</h3>
+                    <p>3 années, une histoire, un parcours… Merci pour votre confiance et bravo pour ce beau parcours !</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7675736734650469640" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7657562181868719378" target="_blank" rel="noopener"><img src="../../media/social/full-black-day.webp" alt="Full Black Day à HEC Biétry" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-07-01">1er juillet 2026</time></p>
+                    <h3>Full Black Day</h3>
+                    <p>Full black du matin au soir, avec une parenthèse artistique au milieu : une journée de style et de créativité sur le campus.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7657562181868719378" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="orientation">
+                <a class="post__visuel" href="https://www.instagram.com/hec.bietry/p/DZlEDfvtwD_/" target="_blank" rel="noopener"><img src="../../media/social/affiche-bac.webp" alt="Affiche : bonne chance aux candidats du baccalauréat" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--orientation">Orientation</span><time datetime="2026-06-14">14 juin 2026</time></p>
+                    <h3>Bonne chance aux candidats du baccalauréat</h3>
+                    <p>Votre avenir commence aujourd’hui. HEC Biétry souhaite bon courage et pleine réussite à tous les candidats au baccalauréat.</p>
+                    <a class="post__lien" href="https://www.instagram.com/hec.bietry/p/DZlEDfvtwD_/" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7647998607164984594" target="_blank" rel="noopener"><img src="../../media/social/brunch-etudiants.webp" alt="Petit brunch entre étudiants sur le campus" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-06-05">5 juin 2026</time></p>
+                    <h3>Barbecue, brunch et finale de Ligue des Champions</h3>
+                    <p>Le genre de journée qu’on aimerait revivre : barbecue, bonne compagnie, petit brunch entre étudiants et finale de Ligue des Champions.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7647998607164984594" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7631665395270700306" target="_blank" rel="noopener"><img src="../../media/social/pyjama-day.webp" alt="Une étudiante en tenue de Pyjama Day" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-04-23">22 et 23 avril 2026</time></p>
+                    <h3>Pyjama Day et Summer vibes</h3>
+                    <p>On troque le style contre le confort… ou on garde les deux ! Après le Pyjama Day, place aux Summer vibes : soleil, bonne humeur et zéro stress au bord de la piscine.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7631665395270700306" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7612629321454193938" target="_blank" rel="noopener"><img src="../../media/social/accueil-mars.webp" alt="Étudiants dans le hall du campus" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-03-02">2 mars 2026</time></p>
+                    <h3>Un accueil plein d’émotion</h3>
+                    <p>En ce début de mois, le campus a tenu à accueillir comme il se doit notre chère « Maman Bijou », dont l’absence avait laissé un vide.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7612629321454193938" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7609820789742767367" target="_blank" rel="noopener"><img src="../../media/social/midnight-vibes-soiree.webp" alt="Ambiance de la soirée Midnight Vibes" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-02-13">13 février 2026</time></p>
+                    <h3>Midnight Vibes : quand la nuit prend vie</h3>
+                    <p>Le vendredi 13 février, au Village des Rives (Biétry), de 19h à l’aube : une soirée étudiante dont le pass incluait l’accès à la boisson et une action de soutien à la lutte contre la drépanocytose.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7609820789742767367" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7604973898744007954" target="_blank" rel="noopener"><img src="../../media/social/affiche-midnight-vibes.webp" alt="Affiche de la soirée Midnight Vibes" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-02-09">9 février 2026</time></p>
+                    <h3>Midnight Vibes : J-4</h3>
+                    <p>La pression monte, l'énergie aussi. Dans 4 jours, on ne parle plus de soirée universitaire, on parle d'expérience.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7604973898744007954" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7592203167039851787" target="_blank" rel="noopener"><img src="../../media/social/journee-can.webp" alt="Étudiants en maillots de la Côte d'Ivoire lors de la journée CAN" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2026-01-06">6 janvier 2026</time></p>
+                    <h3>La journée CAN</h3>
+                    <p>Maillots colorés, sourires et fierté : notre journée CAN a été un vrai succès grâce à vous.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7592203167039851787" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="scolaire">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7580846981631757624" target="_blank" rel="noopener"><img src="../../media/social/election-presidentielle.webp" alt="Façade du campus HEC Biétry le jour de l'élection présidentielle étudiante" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--scolaire">Vie scolaire</span><time datetime="2025-12-05">5 décembre 2025</time></p>
+                    <h3>L’élection présidentielle des étudiants</h3>
+                    <p>Deux candidats engagés, des débats et un vote : revivez l’élection présidentielle de HEC Biétry tenue le vendredi 5 décembre 2025.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7580846981631757624" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="orientation">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7542300885590756613" target="_blank" rel="noopener"><img src="../../media/social/finance-filiere.webp" alt="Une étudiante en veste noire assise" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--orientation">Orientation</span><time datetime="2025-08-24">24 août 2025</time></p>
+                    <h3>La finance est faite pour vous ?</h3>
+                    <p>Passionné par les chiffres et l'économie ? Découvrez une filière qui ouvre les portes de carrières stables et bien rémunérées.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7542300885590756613" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="scolaire">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7542305167081737528" target="_blank" rel="noopener"><img src="../../media/social/temoignage-l3.webp" alt="Piscine et fauteuil sur le campus" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--scolaire">Vie scolaire</span><time datetime="2025-08-24">24 août 2025</time></p>
+                    <h3>Témoignage : « J'ai intégré HEC Abidjan en Licence 3 »</h3>
+                    <p>« Mon parcours a été incroyable. C'est bien plus qu'une école, c'est un tremplin pour l'avenir. »</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7542305167081737528" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7505116940713594118" target="_blank" rel="noopener"><img src="../../media/social/journee-culturelle.webp" alt="Étudiante en tenue traditionnelle lors de la Journée culturelle" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2025-05-16">16 mai 2025</time></p>
+                    <h3>La Journée culturelle</h3>
+                    <p>Des looks, du style, de l’audace et une belle ambiance : merci à tous pour votre énergie lors de la Journée culturelle avec HEC Biétry.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7505116940713594118" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel post__visuel--emoji" href="https://www.tiktok.com/@hec.bietry/video/7449516358183701766" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><span>🎄</span></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2024-12-17">17 décembre 2024</time></p>
+                    <h3>Ivochella : la magie de Noël</h3>
+                    <p>La magie de Noël rencontre l'énergie d'un festival : la soirée de Noël de l'année, entre traditions festives et vibes de festival.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7449516358183701766" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="sante">
+                <a class="post__visuel post__visuel--emoji" href="https://www.tiktok.com/@hec.bietry/video/7430101088797199621" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><span>🎀</span></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--sante">Santé et solidarité</span><time datetime="2024-10-26">26 octobre 2024</time></p>
+                    <h3>Octobre rose 2024 : merci pour cette journée</h3>
+                    <p>Retour sur la journée Octobre rose 2024 organisée par HEC Biétry.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7430101088797199621" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7316272788350717190" target="_blank" rel="noopener"><img src="../../media/social/marche-noel.webp" alt="Couronne de Noël sur le campus" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2023-12-24">24 décembre 2023</time></p>
+                    <h3>Le marché de Noël</h3>
+                    <p>Le campus s'est habillé aux couleurs de Noël pour son marché de Noël.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7316272788350717190" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            <article class="post" data-cat="extra">
+                <a class="post__visuel" href="https://www.tiktok.com/@hec.bietry/video/7315861439137336581" target="_blank" rel="noopener"><img src="../../media/social/journee-liban.webp" alt="Façade de HEC Biétry" loading="lazy"></a>
+                <div class="post__corps">
+                    <p class="post__meta"><span class="post__cat post__cat--extra">Extra-scolaire</span><time datetime="2023-11-22">22 novembre 2023</time></p>
+                    <h3>Journée de l'indépendance du Liban</h3>
+                    <p>HEC Biétry a célébré la journée de l'indépendance du Liban avec ses étudiants.</p>
+                    <a class="post__lien" href="https://www.tiktok.com/@hec.bietry/video/7315861439137336581" target="_blank" rel="noopener">Voir la publication →</a>
+                </div>
+            </article>
+            </div>
+            <p class="posts-plus"><button type="button" class="btn btn-rouge" id="posts-plus" hidden>Afficher plus d'articles</button></p>
+        </div>
+    </section>
+
+    <section class="bloc">
+        <p class="surtitre">En vidéo</p>
+        <h2>Le campus en mouvement</h2>
+        <div class="videos">
+            <a class="video-carte" href="https://www.tiktok.com/@hec.bietry/video/7707744467633179905" target="_blank" rel="noopener"><img src="../../media/social/soutenances-2026.webp" alt="" loading="lazy"><span class="video-carte__play" aria-hidden="true">▶</span><span class="video-carte__titre">Soutenances 2026 à HEC Biétry<small>Voir la vidéo sur TikTok</small></span></a>
+            <a class="video-carte" href="https://www.tiktok.com/@hec.bietry/video/7699969336726932737" target="_blank" rel="noopener"><img src="../../media/social/podcast-invitee.webp" alt="" loading="lazy"><span class="video-carte__play" aria-hidden="true">▶</span><span class="video-carte__titre">Le podcast HEC Abidjan Biétry<small>Voir la vidéo sur TikTok</small></span></a>
+            <a class="video-carte" href="https://www.tiktok.com/@hec.bietry/video/7706653204053757205" target="_blank" rel="noopener"><img src="../../media/social/questions-surprises.webp" alt="" loading="lazy"><span class="video-carte__play" aria-hidden="true">▶</span><span class="video-carte__titre">Questions surprises sur le campus<small>Voir la vidéo sur TikTok</small></span></a>
+            <a class="video-carte" href="https://www.tiktok.com/@hec.bietry/video/7705515918394182933" target="_blank" rel="noopener"><img src="../../media/social/anciens-nouveaux-foot.webp" alt="" loading="lazy"><span class="video-carte__play" aria-hidden="true">▶</span><span class="video-carte__titre">Anciens contre nouveaux<small>Voir la vidéo sur TikTok</small></span></a>
+        </div>
+        <p class="intro">Retrouvez toutes nos vidéos sur <a href="https://www.tiktok.com/@hec.bietry" target="_blank" rel="noopener">TikTok</a>.</p>
+    </section>
+
+    <section class="bande">
+        <div class="bloc">
+            <p class="surtitre">Nos affiches</p>
+            <h2>Les affiches de l'école</h2>
+            <div class="affiches">
+            <figure class="affiche"><a href="../../media/social/affiche-midnight-vibes.webp" target="_blank" rel="noopener"><img src="../../media/social/affiche-midnight-vibes.webp" alt="Affiche de la soirée Midnight Vibes, vendredi 13 février au Village des Rives, Biétry" loading="lazy"></a><figcaption>Midnight Vibes · 13 février 2026</figcaption></figure>
+            <figure class="affiche"><a href="../../media/social/affiche-bac.webp" target="_blank" rel="noopener"><img src="../../media/social/affiche-bac.webp" alt="Affiche : bonne chance aux candidats du baccalauréat" loading="lazy"></a><figcaption>Bonne chance aux candidats du bac · juin 2026</figcaption></figure>
+            <figure class="affiche"><a href="../../media/social/affiche-portes-succes.webp" target="_blank" rel="noopener"><img src="../../media/social/affiche-portes-succes.webp" alt="Affiche : ouvrez les portes à d’infinies possibilités, diplômes homologués et diplômes européens accrédités" loading="lazy"></a><figcaption>Ouvrez les portes à d’infinies possibilités</figcaption></figure>
+            <figure class="affiche"><a href="../../media/social/affiche-eid.webp" target="_blank" rel="noopener"><img src="../../media/social/affiche-eid.webp" alt="Affiche Eid Mubarak de HEC Biétry" loading="lazy"></a><figcaption>Eid Mubarak · mars 2026</figcaption></figure>
+            <figure class="affiche"><a href="../../media/social/affiche-paques.webp" target="_blank" rel="noopener"><img src="../../media/social/affiche-paques.webp" alt="Affiche de Pâques de HEC Biétry" loading="lazy"></a><figcaption>Joyeuses Pâques · avril 2026</figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="bloc">
+        <p class="surtitre">Dans le réseau</p>
+        <h2>Actualités de HEC Abidjan</h2>
+        <div class="cartes cartes--3">
+            <article class="carte"><div class="carte__icone" aria-hidden="true">🎓</div><h3>Remise des diplômes</h3><p>HEC Abidjan a célébré la cérémonie de remise des diplômes des promotions 2023-2024 et 2024-2025 : une journée de célébration, d’émotion et de fierté.</p></article>
+            <article class="carte"><div class="carte__icone" aria-hidden="true">🏛️</div><h3>25 ans d’excellence</h3><p>Il y a 25 ans naissait une vision : former autrement, former des leaders et des bâtisseurs capables de transformer l’Afrique et le monde.</p></article>
+            <article class="carte"><div class="carte__icone" aria-hidden="true">🌍</div><h3>HEC Abidjan et l’UNICEF</h3><p>HEC Abidjan rejoint l’UNICEF autour de la plateforme YOMA : compétences, engagement et entrepreneuriat, de nouvelles opportunités pour les étudiants.</p></article>
+            <article class="carte"><div class="carte__icone" aria-hidden="true">💬</div><h3>Conférence Yoma × HEC Abidjan</h3><p>« Un diplôme suffit-il pour réussir ? » Les étudiants ont eu la réponse lors d’une conférence consacrée à l’employabilité.</p></article>
+            <article class="carte"><div class="carte__icone" aria-hidden="true">🏀</div><h3>Défi GOAT avec BIC</h3><p>Défi basket, roue de la chance et mascottes : BIC 4 Colours s’est invité sur le campus pour une journée d’animations.</p></article>
+            <article class="carte"><div class="carte__icone" aria-hidden="true">💙</div><h3>Novembre bleu</h3><p>Un homme aussi peut avoir peur, tomber malade et demander de l’aide. HEC Abidjan se mobilise pour la santé des hommes avec un rendez-vous le lundi 16 novembre.</p></article>
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2>Envie de vivre la vie à HEC Biétry ?</h2>
+        <p>Rejoignez une communauté d'étudiants ambitieux.</p>
+        <div class="cta__actions">
+            <a class="btn btn-rouge" href="admissions.html">Déposer ma candidature</a>
+            <a class="btn btn-clair" href="campus.html">Découvrir le campus</a>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+    <footer class="pied">
+        <div class="pied__contenu">
+            <div class="pied__marque">
+                <img src="../../media/logo-hec-bietry.webp" alt="HEC Business School Biétry">
+                <p>HEC Business School<br>Abidjan Biétry, Côte d'Ivoire</p>
+            </div>
+            <nav class="pied__liens" aria-label="Liens du pied de page">
+                <h2>Navigation</h2>
+                <ul>
+                    <li><a href="../../index.html">Accueil</a></li>
+                    <li><a href="uni.html">L'université</a></li>
+                    <li><a href="campus.html">Campus</a></li>
+                    <li><a href="formation.html">Formation</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="pied__contact">
+                <h2>Contact</h2>
+                <p>Rue du canal, Biétry<br>Non loin de la Pharmacie Perusia<br>Abidjan, Côte d'Ivoire</p>
+                <p><a href="tel:+2252721353553">(+225) 27 21 35 35 53</a><br><a href="tel:+2250709746755">(+225) 07 09 74 67 55</a></p>
+                <p><a href="mailto:contact@hecabidjan.ci">contact@hecabidjan.ci</a></p>
+                <p class="pied__social"><a href="https://www.instagram.com/hec.bietry/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/hecabidjanci" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@hec.bietry" target="_blank" rel="noopener">TikTok</a></p>
+            </div>
+        </div>
+        <p class="pied__copy">&copy; 2026 HEC Business School. Tous droits réservés. · Site réalisé par <a href="https://sjrafob.github.io" target="_blank" rel="noopener">SJRAFOB</a></p>
+        <a class="whatsapp" href="https://wa.me/2250709746755?text=Bonjour%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20HEC%20Bi%C3%A9try." target="_blank" rel="noopener" aria-label="Discuter sur WhatsApp"><span aria-hidden="true">💬</span> WhatsApp</a>
+    </footer>
+</body>
+</html>

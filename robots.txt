@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sjrafob.github.io/hec-bietry/sitemap.xml

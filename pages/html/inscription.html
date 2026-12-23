@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - HEC Business School</title>
+    <meta name="description" content="Créez votre compte étudiant HEC Business School.">
+    <meta name="theme-color" content="#0b1f4d">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="HEC Business School Biétry">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="Inscription - HEC Business School">
+    <meta property="og:description" content="Créez votre compte étudiant HEC Business School.">
+    <link rel="icon" type="image/png" href="../../media/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/log.css">
+    <script src="../js/menu.js" defer></script>
+    <script src="../js/forms.js" defer></script>
+</head>
+<body>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+    <header>
+        <div class="prem">
+            <span>Envie de nous rejoindre ?</span>
+            <a href="admissions.html">Déposer ma candidature</a>
+        </div>
+
+        <nav>
+            <p class="logo">
+                <a href="../../index.html">
+                    <img src="../../media/logo-hec-bietry.webp" alt="HEC Business School Biétry, retour à l'accueil">
+                </a>
+            </p>
+
+            <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="menu" id="menu">
+                <h3>HEC BUSINESS SCHOOL</h3>
+                <ul>
+                    <li><a href="uni.html">L'université</a></li>
+                    <li><a href="campus.html">Campus</a></li>
+                    <li><a href="formation.html">Formation</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="log">
+                <a href="connexion.html"><img src="../../media/avatar.jpg" alt="Se connecter" height="50" width="50"></a>
+            </div>
+        </nav>
+    </header>
+    <div id="contenu"></div>
+
+    <main class="auth">
+        <form class="auth-card auth-card--large" action="#" method="post" data-form="inscription">
+            <h1>Inscription</h1>
+            <p class="auth-sous">Créez votre compte étudiant HEC Business School.</p>
+            <div class="auth-row">
+                <div class="champ">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom" autocomplete="family-name" required>
+                </div>
+                <div class="champ">
+                    <label for="prenom">Prénom</label>
+                    <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" autocomplete="given-name" required>
+                </div>
+            </div>
+            <div class="auth-row">
+                <div class="champ">
+                    <label for="date_naissance">Date de naissance</label>
+                    <input type="date" id="date_naissance" name="date_naissance" autocomplete="bday" required>
+                </div>
+                <div class="champ">
+                    <label for="niveau">Niveau</label>
+                    <select id="niveau" name="niveau" required>
+                        <option value="">-- Choisir --</option>
+                        <option>Licence</option>
+                        <option>Master</option>
+                        <option>MBA</option>
+                        <option>Doctorat</option>
+                    </select>
+                </div>
+            </div>
+            <div class="champ">
+                <label for="filiere">Filière</label>
+                <input type="text" id="filiere" name="filiere" placeholder="Ex : Finance et Comptabilité" required>
+            </div>
+            <div class="champ">
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email" name="email" placeholder="vous@exemple.com" autocomplete="email" required>
+            </div>
+            <div class="auth-row">
+                <div class="champ">
+                    <label for="password">Mot de passe (8 caractères min.)</label>
+                    <input type="password" id="password" name="password" placeholder="Mot de passe" minlength="8" autocomplete="new-password" required>
+                </div>
+                <div class="champ">
+                    <label for="password-confirm">Confirmer le mot de passe</label>
+                    <input type="password" id="password-confirm" name="password_confirm" placeholder="Mot de passe" minlength="8" autocomplete="new-password" required>
+                </div>
+            </div>
+            <p class="form-msg" role="status" aria-live="polite"></p>
+            <button type="submit" class="auth-btn">S'inscrire</button>
+            <p class="auth-lien">Déjà inscrit ? <a href="connexion.html">Se connecter</a></p>
+        </form>
+    </main>
+
+
+    
+
+
+
+
+
+
+
+
+    <footer class="pied">
+        <div class="pied__contenu">
+            <div class="pied__marque">
+                <img src="../../media/logo-hec-bietry.webp" alt="HEC Business School Biétry">
+                <p>HEC Business School<br>Abidjan Biétry, Côte d'Ivoire</p>
+            </div>
+            <nav class="pied__liens" aria-label="Liens du pied de page">
+                <h2>Navigation</h2>
+                <ul>
+                    <li><a href="../../index.html">Accueil</a></li>
+                    <li><a href="uni.html">L'université</a></li>
+                    <li><a href="campus.html">Campus</a></li>
+                    <li><a href="formation.html">Formation</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="pied__contact">
+                <h2>Contact</h2>
+                <p>Rue du canal, Biétry<br>Non loin de la Pharmacie Perusia<br>Abidjan, Côte d'Ivoire</p>
+                <p><a href="tel:+2252721353553">(+225) 27 21 35 35 53</a><br><a href="tel:+2250709746755">(+225) 07 09 74 67 55</a></p>
+                <p><a href="mailto:contact@hecabidjan.ci">contact@hecabidjan.ci</a></p>
+                <p class="pied__social"><a href="https://www.instagram.com/hec.bietry/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/hecabidjanci" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@hec.bietry" target="_blank" rel="noopener">TikTok</a></p>
+            </div>
+        </div>
+        <p class="pied__copy">&copy; 2026 HEC Business School. Tous droits réservés. · Site réalisé par <a href="https://sjrafob.github.io" target="_blank" rel="noopener">SJRAFOB</a></p>
+        <a class="whatsapp" href="https://wa.me/2250709746755?text=Bonjour%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20HEC%20Bi%C3%A9try." target="_blank" rel="noopener" aria-label="Discuter sur WhatsApp"><span aria-hidden="true">💬</span> WhatsApp</a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* ===== Page Contact ===== */
+.contact-hero{
+    background: linear-gradient(135deg, var(--bleu-nuit), var(--bleu));
+    color: #fff;
+    text-align: center;
+    padding: 46px 20px 40px;
+}
+.contact-hero__sur{
+    display: inline-block;
+    margin: 0 0 10px;
+    padding: 4px 14px;
+    border-radius: 20px;
+    background: var(--rouge);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+.contact-hero h1{ margin: 0 0 10px; font-size: clamp(1.7rem, 4vw, 2.6rem); }
+.contact-hero p{ max-width: 640px; margin: 0 auto 18px; line-height: 1.6; }
+.contact-hero__actions{ display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.contact-carte{ max-width: 960px; margin: 0 auto; padding: 36px 20px 50px; text-align: center; }
+.contact-carte h2{ color: var(--bleu-nuit); }
+.contact-carte a{ color: var(--bleu); font-weight: 600; }
+.map-frame{ width: 100%; height: 360px; border: 0; border-radius: 12px; display: block; margin: 12px 0; }

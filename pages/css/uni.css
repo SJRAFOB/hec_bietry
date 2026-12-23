@@ -1,0 +1,80 @@
+/* Page L'université */
+.uni-hero{
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    min-height: calc(100vh - 100px);
+    min-height: calc(100svh - 100px);
+    overflow: hidden;
+    background-color: var(--bleu-nuit);
+}
+.uni-hero__img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center 15%;
+}
+.uni-hero__voile{
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(180deg, rgba(11, 31, 77, 0) 30%, rgba(11, 31, 77, 0.55) 62%, rgba(11, 31, 77, 0.92) 100%);
+}
+.uni-hero__texte{
+    position: relative;
+    z-index: 1;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 880px;
+    padding: 30px 24px 44px;
+    color: #fff;
+    text-align: center;
+}
+.uni-hero__sur{
+    display: inline-block;
+    margin: 0;
+    padding: 4px 16px;
+    border-radius: 20px;
+    background-color: var(--rouge);
+    font-size: 0.72em;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+.uni-hero h1{
+    margin: 0.35em 0 0.3em;
+    color: #fff;
+    font-size: clamp(1.8rem, 4.2vw, 2.9rem);
+    line-height: 1.15;
+    text-shadow: 0 3px 14px rgba(0, 0, 0, 0.6);
+}
+.uni-hero__texte > p{
+    margin: 0 0 10px;
+    color: #fff;
+    font-size: clamp(0.92rem, 1.5vw, 1.05rem);
+    line-height: 1.65;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+.uni-hero__texte > p.uni-hero__slogan{
+    margin: 14px 0 18px;
+    color: var(--ciel-clair);
+    font-weight: 600;
+}
+.uni-hero__actions{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+@media (max-width: 900px){
+    .uni-hero{ min-height: calc(100svh - 82px); }
+    .uni-hero__texte{ padding: 20px 16px 30px; }
+}

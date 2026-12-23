@@ -1,0 +1,99 @@
+/* Pages connexion et inscription */
+.auth{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 72vh;
+    padding: 30px 16px 56px;
+    background:
+        radial-gradient(circle at 12% 18%, rgba(47, 168, 224, 0.28), transparent 42%),
+        radial-gradient(circle at 88% 82%, rgba(189, 32, 33, 0.14), transparent 42%);
+}
+
+.auth-card{
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 440px;
+    padding: 28px 30px 24px;
+    border-top: 5px solid var(--rouge);
+    border-radius: 18px;
+    background-color: #fff;
+    box-shadow: 0 14px 36px rgba(11, 31, 77, 0.18);
+}
+.auth-card--large{ max-width: 640px; }
+
+.auth-card h1{
+    margin: 0 0 4px;
+    color: var(--bleu-nuit);
+    font-size: 1.6em;
+    text-align: center;
+}
+.auth-sous{
+    margin: 0 0 20px;
+    color: #4a5a78;
+    font-size: 0.9em;
+    text-align: center;
+}
+
+.auth-row{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.champ{ margin-bottom: 14px; }
+.champ label{
+    display: block;
+    margin-bottom: 5px;
+    color: var(--bleu-nuit);
+    font-size: 0.85em;
+    font-weight: 600;
+}
+.champ input,
+.champ select{
+    box-sizing: border-box;
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+    border: 2px solid #cfd9e6;
+    border-radius: 10px;
+    background-color: #fff;
+    font-size: 0.95em;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.champ input:hover,
+.champ select:hover{ border-color: var(--ciel); }
+.champ input:focus,
+.champ select:focus{
+    border-color: var(--bleu);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(6, 82, 221, 0.18);
+}
+
+.auth-btn{
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--bleu);
+    color: #fff;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+.auth-btn:hover{ background-color: var(--bleu-nuit); transform: translateY(-1px); }
+
+.auth-lien{
+    margin: 16px 0 0;
+    font-size: 0.9em;
+    text-align: center;
+}
+.auth-lien a{ color: var(--bleu); font-weight: 600; }
+.auth-lien a:hover{ color: var(--rouge); }
+
+@media (max-width: 600px){
+    .auth-card{ padding: 22px 18px 20px; }
+    .auth-row{ grid-template-columns: 1fr; gap: 0; }
+}
