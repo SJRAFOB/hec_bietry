@@ -330,7 +330,7 @@ header.menu-ouvert nav{
 }
 .cartes{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
     gap: 18px;
     margin-top: 26px;
 }
@@ -368,7 +368,7 @@ header.menu-ouvert nav{
     margin: 0 auto;
     padding: 28px 20px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
     gap: 18px;
     text-align: center;
 }
@@ -395,7 +395,7 @@ header.menu-ouvert nav{
 .bande .points li{ background: var(--fond-clair); }
 .marque-img{ height: 74px; width: auto; margin: 0 0 10px; }
 .intro{ max-width: 820px; margin: 0 auto 22px; line-height: 1.65; color: #333; }
-.cartes--campus{ grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); text-align: left; }
+.cartes--campus{ grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr)); text-align: left; }
 .cartes--campus .carte{ text-align: left; }
 .cartes--campus .carte h3{ margin: 0 0 4px; }
 .carte__type{ display: block; margin: 0 0 8px; color: var(--bleu); font-size: 0.82rem; font-weight: 600; }
@@ -415,7 +415,7 @@ header.menu-ouvert nav{
 }
 @media (min-width:900px){ .cartes--3{ grid-template-columns: repeat(3, 1fr); } }
 .sous-titre{ margin: 26px 0 8px; color: var(--bleu-nuit); font-size: 1.15rem; }
-.cartes--2{ grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); max-width: 860px; margin: 22px auto 0; }
+.cartes--2{ grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); max-width: 860px; margin: 22px auto 0; }
 .cartes--2 .carte{ text-align: left; }
 .cartes--2 .carte h3{ margin: 0 0 6px; color: var(--rouge-fonce); }
 .pied__social{ margin-top: 4px; }
@@ -540,4 +540,314 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 @media (max-width: 600px){ .whatsapp{ padding: 12px; } .whatsapp{ font-size: 0; gap: 0; } .whatsapp span{ font-size: 1.3rem; } }
 @media (prefers-reduced-motion: reduce){
     *{ scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* ==========================================================
+   ANIMATIONS (toutes les pages)
+   - apparition au défilement (classes posées par menu.js)
+   - effet "texte sélectionné" au survol
+   - cartes qui se soulèvent, images qui zooment, boutons brillants
+   ========================================================== */
+
+/* Entrée de la page */
+body{ animation: page-entree .6s ease both; }
+@keyframes page-entree{ from{ opacity: 0; } to{ opacity: 1; } }
+
+/* Barre de progression de lecture (créée par menu.js) */
+.progression{
+    position: fixed; top: 0; left: 0; right: 0; height: 4px; z-index: 2000;
+    background: linear-gradient(90deg, var(--rouge), var(--bleu));
+    transform: scaleX(0); transform-origin: left; pointer-events: none;
+}
+
+/* Apparition au défilement : seulement si menu.js a pu tout préparer (classe .anim) */
+html.anim .reveal{
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity .7s ease, transform .8s cubic-bezier(.2,.7,.2,1);
+    transition-delay: var(--d, 0s);
+}
+html.anim .reveal.visible{ opacity: 1; transform: none; }
+
+/* Texte du hero : entrée en cascade au chargement */
+.hero-video__texte > *, .fil-hero > *{ animation: monter .8s cubic-bezier(.2,.7,.2,1) both; }
+.hero-video__texte > :nth-child(2), .fil-hero > :nth-child(2){ animation-delay: .12s; }
+.hero-video__texte > :nth-child(3), .fil-hero > :nth-child(3){ animation-delay: .24s; }
+.hero-video__texte > :nth-child(4), .fil-hero > :nth-child(4){ animation-delay: .36s; }
+.hero-video__texte > :nth-child(5), .fil-hero > :nth-child(5){ animation-delay: .48s; }
+@keyframes monter{ from{ opacity: 0; transform: translateY(26px); } to{ opacity: 1; transform: none; } }
+
+/* Vidéo du hero : lent zoom */
+.hero-video__media{ animation: zoom-lent 26s ease-in-out infinite alternate; }
+@keyframes zoom-lent{ from{ transform: scale(1); } to{ transform: scale(1.07); } }
+
+/* ---- Effet "sélectionné" au survol des textes ---- */
+:where(.bloc, .bande, .fil-bloc, .fil-corps) > p,
+.intro, .fil-liste li, .condition-card li, .niveau-body li, .post__corps p{
+    border-radius: 6px;
+    transition: background-color .25s ease, box-shadow .25s ease, color .25s ease;
+}
+:where(.bloc, .bande, .fil-bloc, .fil-corps) > p:hover,
+.intro:hover, .fil-liste li:hover, .condition-card li:hover, .niveau-body li:hover, .post__corps p:hover{
+    background-color: rgba(6, 82, 221, .10);
+    box-shadow: 0 0 0 6px rgba(6, 82, 221, .10), inset 3px 0 0 -0px var(--rouge);
+    color: var(--bleu-nuit);
+}
+/* sur fond sombre */
+.hero-video__texte > p:hover, .cta p:hover, .chiffres span:hover{
+    background-color: rgba(255, 255, 255, .14);
+    box-shadow: 0 0 0 6px rgba(255, 255, 255, .14);
+    border-radius: 6px;
+}
+.hero-video__texte > p, .cta p, .chiffres span{ transition: background-color .25s ease, box-shadow .25s ease; }
+
+/* Titres : la barre rouge s'allonge au survol */
+.bloc h2::after{ transition: width .35s ease; }
+.bloc:hover h2::after{ width: 96px; }
+
+/* ---- Cartes : elles se soulèvent ---- */
+.carte, .post, .niveau-card, .condition-card, .date-card, .etape-card, .vie-card, .gallery-item,
+.contact-info-item, .stat-item, .faq-item, .video-carte, .affiche, .program-item, .chiffres__liste > div{
+    transition: transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, background-color .3s ease;
+}
+.carte:hover, .post:hover, .niveau-card:hover, .condition-card:hover, .date-card:hover, .etape-card:hover,
+.vie-card:hover, .gallery-item:hover, .contact-info-item:hover, .stat-item:hover, .video-carte:hover,
+.affiche:hover, .program-item:hover{
+    transform: translateY(-7px);
+    box-shadow: 0 18px 38px rgba(11, 31, 77, .20);
+}
+.chiffres__liste > div:hover{ transform: translateY(-5px) scale(1.04); }
+.faq-item:hover{ box-shadow: 0 8px 22px rgba(11, 31, 77, .14); }
+
+/* ---- Images : zoom doux dans leur cadre ---- */
+.post__visuel, .gallery-item, .video-carte, .affiche, .carte__visuel, .duo > div:last-child{ overflow: hidden; }
+.post__visuel img, .gallery-item img, .video-carte img, .affiche img, .carte img, .duo img{
+    transition: transform .6s cubic-bezier(.2,.7,.2,1);
+}
+.post:hover .post__visuel img, .gallery-item:hover img, .video-carte:hover img, .affiche:hover img,
+.carte:hover img, .duo:hover img{ transform: scale(1.07); }
+
+/* ---- Boutons : reflet qui traverse + enfoncement ---- */
+.btn, .btn-postuler, .btn-submit, .filtre{ position: relative; overflow: hidden; }
+.btn::after, .btn-postuler::after, .btn-submit::after{
+    content: ""; position: absolute; top: 0; left: -80%; width: 55%; height: 100%;
+    background: linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent);
+    transform: skewX(-20deg); transition: left .6s ease; pointer-events: none;
+}
+.btn:hover::after, .btn-postuler:hover::after, .btn-submit:hover::after{ left: 130%; }
+.btn:active, .btn-postuler:active, .btn-submit:active{ transform: scale(.96); }
+.filtre{ transition: transform .2s ease, background-color .2s ease, color .2s ease; }
+.filtre:hover{ transform: translateY(-2px); }
+
+/* ---- Liens du pied de page et du menu ---- */
+.pied__liens a{ display: inline-block; transition: transform .2s ease, color .2s ease; }
+.pied__liens a:hover{ transform: translateX(5px); }
+.menu ul li{ transition: background-color .2s ease, transform .2s ease; }
+
+/* ---- Champs de formulaire ---- */
+input, select, textarea{ transition: box-shadow .25s ease, border-color .25s ease; }
+input:focus, select:focus, textarea:focus{ outline: none; border-color: var(--bleu); box-shadow: 0 0 0 4px rgba(6, 82, 221, .22); }
+
+/* ---- Bouton WhatsApp : pulsation ---- */
+.whatsapp{ animation: pulsation 2.8s ease-in-out infinite; }
+@keyframes pulsation{
+    0%, 100%{ box-shadow: 0 6px 18px rgba(0,0,0,.25), 0 0 0 0 rgba(18, 140, 74, .55); }
+    60%{ box-shadow: 0 6px 18px rgba(0,0,0,.25), 0 0 0 16px rgba(18, 140, 74, 0); }
+}
+.whatsapp:hover{ animation-play-state: paused; transform: scale(1.06); }
+
+@media (prefers-reduced-motion: reduce){
+    body, .hero-video__texte > *, .fil-hero > *, .hero-video__media, .whatsapp{ animation: none !important; }
+    html.anim .reveal{ opacity: 1; transform: none; }
+}
+
+/* ==========================================================
+   HEADER et FOOTER améliorés (générés par un modèle unique : identiques partout)
+   ========================================================== */
+
+/* ---- Header : page active, téléphone dans le bandeau ---- */
+.menu ul li.actif{ background-color: var(--bleu); border-color: var(--bleu); }
+.menu ul li.actif a{ color: #fff; }
+.menu ul li.actif:hover{ background-color: var(--bleu-nuit); border-color: var(--bleu-nuit); }
+.menu ul li:not(.actif):hover{ transform: translateY(-2px); }
+.menu ul li a{ transition: color .2s ease; }
+.prem__tel{ white-space: nowrap; }
+.prem__tel a{ text-decoration: none; }
+.accueil header:not(.header-compact):not(.menu-ouvert) .prem__tel a{ color: #fff; }
+@media (max-width: 700px){ .prem__tel{ display: none; } }
+@media (max-width: 1060px) and (min-width: 901px){ .menu ul{ gap: 8px; } .menu ul li a{ padding: 3px 9px; font-size: .8em; } }
+
+/* ---- Footer : 4 colonnes, réseaux, horaires, retour en haut ---- */
+.pied__contenu{ grid-template-columns: 1.3fr .9fr 1.2fr 1.3fr; gap: 32px; max-width: 1180px; }
+@media (max-width: 980px){ .pied__contenu{ grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px){ .pied__contenu{ grid-template-columns: 1fr; gap: 22px; } }
+.pied__texte{ max-width: 32ch; color: var(--ciel-clair); }
+.pied__reseaux{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.pied__reseaux a{
+    padding: 6px 14px; border: 1px solid rgba(255, 255, 255, .35); border-radius: 999px;
+    font-size: .9em; text-decoration: none;
+    transition: background-color .25s ease, border-color .25s ease, transform .25s ease;
+}
+.pied__reseaux a:hover{ background-color: var(--rouge); border-color: var(--rouge); color: #fff; text-decoration: none; transform: translateY(-3px); }
+.pied__horaires{ margin-top: 10px; padding-left: 10px; border-left: 3px solid var(--rouge); }
+.pied__horaires small{ color: var(--ciel-clair); }
+.pied__bas{
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    max-width: 1180px; margin: 0 auto; padding: 12px 20px 14px; border-top: 1px solid rgba(255, 255, 255, .15);
+}
+.pied__bas .pied__copy{ margin: 0; padding: 0; border: 0; text-align: left; }
+.pied__haut{
+    padding: 6px 14px; border-radius: 999px; background-color: rgba(255, 255, 255, .12);
+    font-weight: 600; text-decoration: none;
+    transition: background-color .25s ease, transform .25s ease;
+}
+.pied__haut:hover{ background-color: var(--rouge); color: #fff; text-decoration: none; transform: translateY(-3px); }
+@media (max-width: 560px){ .pied__bas{ justify-content: center; text-align: center; } .pied__bas .pied__copy{ text-align: center; } }
+
+/* le bouton WhatsApp flottant ne doit pas cacher "Haut de page" */
+.pied__bas{ padding-right: 190px; }
+@media (max-width: 600px){ .pied__bas{ padding-right: 20px; padding-bottom: 74px; } }
+
+/* ==========================================================
+   HEADER : bouton « Postuler » + menu déroulant « Formation »
+   ========================================================== */
+.log{ display: flex; align-items: center; gap: 12px; }
+.nav-postuler{
+    position: relative;
+    overflow: hidden;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: var(--rouge);
+    color: #fff;
+    font-size: .85em;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(200, 30, 30, .35);
+    transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease;
+}
+.nav-postuler:hover, .nav-postuler:focus-visible{ background: var(--bleu); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(6, 82, 221, .35); }
+header.header-compact .nav-postuler{ padding: 5px 13px; }
+
+/* Formation : sous-menu */
+.menu ul li.deroulant{ position: relative; display: flex; align-items: center; }
+.menu ul li.deroulant > a{ flex: 1; }
+.sous-bascule{
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--bleu);
+    font-size: .8em;
+    line-height: 1;
+    padding: 4px 8px 4px 0;
+    cursor: pointer;
+    transition: transform .2s ease;
+}
+.menu ul li.actif .sous-bascule{ color: #fff; }
+.deroulant.ouvert .sous-bascule{ transform: rotate(180deg); }
+.menu .sous-menu{
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 50%;
+    translate: -50% 0;
+    z-index: 1100;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 250px;
+    margin: 0;
+    padding: 8px;
+    list-style: none;
+    background: #fff;
+    border: 2px solid var(--rouge);
+    border-radius: 12px;
+    box-shadow: 0 14px 30px rgba(10, 30, 80, .22);
+}
+.menu .sous-menu::before{ content: ""; position: absolute; left: 0; right: 0; top: -10px; height: 10px; } /* pont pour garder le survol */
+.menu .sous-menu li{ border: 0; border-radius: 8px; background: transparent; text-align: left; transform: none !important; }
+.menu .sous-menu li a{ padding: 7px 12px; color: var(--bleu); font-size: .85em; font-weight: 600; white-space: nowrap; }
+.menu .sous-menu li:hover{ background: var(--ciel-clair); }
+.menu .sous-menu .sous-tout{ margin-top: 4px; border-top: 1px solid #dfe6f5; border-radius: 0 0 8px 8px; }
+.menu .sous-menu .sous-tout a{ color: var(--rouge); font-weight: 700; }
+@media (min-width: 901px){
+    .deroulant:hover > .sous-menu, .deroulant:focus-within > .sous-menu, .deroulant.ouvert > .sous-menu{
+        display: flex;
+        animation: sous-menu-entree .18s ease both;
+    }
+}
+@keyframes sous-menu-entree{ from{ opacity: 0; translate: -50% -6px; } to{ opacity: 1; translate: -50% 0; } }
+
+@media (max-width: 900px){
+    .menu ul li.deroulant{ flex-wrap: wrap; }
+    .menu .sous-menu{
+        position: static;
+        translate: none;
+        flex: 0 0 100%;
+        min-width: 0;
+        margin-top: 6px;
+        border: 0;
+        border-top: 1px solid #dfe6f5;
+        border-radius: 0;
+        box-shadow: none;
+        background: transparent;
+    }
+    .menu .sous-menu::before{ display: none; }
+    .menu .sous-menu li{ text-align: center; }
+    .menu .sous-menu li a{ white-space: normal; }
+    .deroulant.ouvert > .sous-menu{ display: flex; }
+    .menu ul li.deroulant > a{ text-align: center; }
+    .sous-bascule{ padding: 4px 12px; }
+}
+@media (max-width: 480px){ .nav-postuler{ display: none; } }
+@media (prefers-reduced-motion: reduce){ .menu .sous-menu{ animation: none !important; } }
+
+/* Mobile : le menu ouvert a son propre fond et défile si l'écran est petit */
+@media (max-width: 900px){
+    header.menu-ouvert nav{
+        height: auto;
+        max-height: calc(100vh - 30px);
+        overflow-y: auto;
+        padding-bottom: 12px;
+        background-color: rgba(255, 255, 255, 0.97);
+    }
+}
+
+/* ==========================================================
+   ANIMATIONS, 2e passage : tout ce qui restait fixe
+   ========================================================== */
+/* Titres d'ouverture de chaque page : apparition en cascade */
+.campus-hero > *, .uni-hero > *, .blog-hero > *, .contact-hero > *, .hero > *, .page-simple > *{
+    animation: monter .8s cubic-bezier(.2,.7,.2,1) both;
+}
+.campus-hero > :nth-child(2), .uni-hero > :nth-child(2), .blog-hero > :nth-child(2), .contact-hero > :nth-child(2), .hero > :nth-child(2){ animation-delay: .12s; }
+.campus-hero > :nth-child(3), .uni-hero > :nth-child(3), .blog-hero > :nth-child(3), .contact-hero > :nth-child(3), .hero > :nth-child(3){ animation-delay: .24s; }
+.campus-hero > :nth-child(n+4), .uni-hero > :nth-child(n+4), .blog-hero > :nth-child(n+4), .contact-hero > :nth-child(n+4), .hero > :nth-child(n+4){ animation-delay: .36s; }
+
+/* Texte : même effet « partie sélectionnée » au survol sur les pages Campus, Admissions, Formation, Contact */
+.section > p, .section li, .points li, .puces li, .etape-card p, .date-card p, .vie-card p,
+.contact-info-item p, .esp p, .entt p, .faq-reponse, .aide p{
+    border-radius: 6px;
+    transition: background-color .25s ease, box-shadow .25s ease, color .25s ease, transform .25s ease;
+}
+.section > p:hover, .section li:hover, .points li:hover, .puces li:hover, .etape-card p:hover, .date-card p:hover,
+.vie-card p:hover, .contact-info-item p:hover, .esp p:hover, .entt p:hover, .faq-reponse:hover, .aide p:hover{
+    background-color: rgba(6, 82, 221, .10);
+    box-shadow: 0 0 0 6px rgba(6, 82, 221, .10), inset 3px 0 0 0 var(--rouge);
+}
+/* Titres de section : léger décalage + couleur au survol */
+.section > h2, .courses > h1, .entt h1, .esp h1{ transition: transform .3s ease, color .3s ease; }
+.section > h2:hover, .courses > h1:hover, .entt h1:hover, .esp h1:hover{ transform: translateX(8px); color: var(--rouge); }
+
+/* Cartes et blocs qui n'avaient pas d'effet */
+.une, .map-container, .contact-info, .faq-item, .cartes--campus .carte{ transition: transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease; }
+.une:hover, .map-container:hover{ transform: translateY(-5px); box-shadow: 0 18px 38px rgba(11, 31, 77, .20); }
+.faq-item:hover{ transform: translateX(4px); }
+.marque-img{ transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.marque-img:hover{ transform: scale(1.06) rotate(-2deg); }
+.etape-numero, .icon, .carte__icone, .prix, .mois{ transition: transform .35s cubic-bezier(.2,.7,.2,1); }
+.etape-card:hover .etape-numero, .contact-info-item:hover .icon, .carte:hover .carte__icone, .niveau-card:hover .prix, .date-card:hover .mois{ transform: scale(1.18) rotate(-4deg); }
+.points li, .puces li{ transition: background-color .25s ease, box-shadow .25s ease; }
+
+@media (prefers-reduced-motion: reduce){
+    .campus-hero > *, .uni-hero > *, .blog-hero > *, .contact-hero > *, .hero > *, .page-simple > *{ animation: none !important; }
 }

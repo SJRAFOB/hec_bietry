@@ -54,7 +54,7 @@
 .filtre:hover{ background: var(--ciel-clair); }
 .filtre.actif{ background: var(--bleu); color: #fff; }
 
-.posts{ display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; text-align: left; }
+.posts{ display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 20px; text-align: left; }
 .post{
     background: #fff;
     border-radius: 14px;
@@ -84,7 +84,7 @@
 
 .videos{ display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-bottom: 18px; }
 
-.affiches{ display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; align-items: start; }
+.affiches{ display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 18px; align-items: start; }
 .affiche{ margin: 0; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 3px 14px rgba(11, 31, 77, 0.12); }
 .affiche a{ display: block; }
 .affiche img{ width: 100%; height: auto; display: block; transition: transform .25s; }

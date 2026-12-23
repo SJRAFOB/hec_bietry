@@ -1,0 +1,30 @@
+IMAGES DES FILIERES — dépose ici une photo par filière, avec EXACTEMENT ce nom de fichier (jpg, jpeg, png ou webp).
+Sites gratuits et utilisables sur un site web : unsplash.com, pexels.com, pixabay.com. Choisis des photos plutôt horizontales (paysage), de bonne qualité.
+Ensuite, dis-moi « images déposées » : je les redimensionne, je les branche sur les cartes (HTML + PHP).
+
+NOM DE FICHIER (sans extension)  |  TITRE DE LA CARTE  |  MOTS À CHERCHER
+
+licence-finance-comptabilite  |  Finance et Comptabilité  |  accounting, calculator, financial documents, accountant at desk
+licence-marketing  |  Marketing  |  marketing team brainstorm, sticky notes, social media strategy
+licence-gestion-patrimoine  |  Gestion du Patrimoine, Assurance, Banque  |  bank, insurance advisor, wealth management, banker client meeting
+licence-marketing-international  |  Marketing International  |  world map business, global trade, international marketing, globe
+licence-ressources-humaines  |  Ressources Humaines  |  job interview, HR recruiter, team meeting, handshake hiring
+licence-logistique  |  Logistique  |  warehouse, cargo containers port, logistics trucks, supply chain
+licence-droit-affaires  |  Droit Des Affaires  |  law books, gavel, lawyer contract signing, business law
+licence-communication-digitale  |  Communication Digitale  |  social media, smartphone content creator, digital communication, community manager
+licence-administration-affaires  |  Administration des Affaires  |  business administration, office meeting, managers boardroom
+licence-numerique-multimedia  |  Techniques Numériques et Multimédia  |  graphic design, video editing, multimedia studio, designer tablet
+licence-informatique  |  Informatique  |  programmer coding, laptop code screen, software developer, computer science
+master-finance  |  Finance  |  stock market charts, finance trader screens, investment, financial analysis
+master-audit-controle-gestion  |  Audit et controle de gestion  |  audit, auditor reviewing documents, management control dashboard, spreadsheets
+master-marketing-management  |  Marketing Management  |  marketing strategy presentation, brand management, market analysis charts
+master-gestion-rh  |  Gestion des ressources humaines  |  human resources management, talent management, team leader, workforce
+master-droit-affaires-fiscalite  |  Droit des affaires et Fiscalité  |  tax documents, taxation, lawyer, legal advice, calculator tax
+master-management-administration-affaires  |  Management et Administration des affaires  |  executive boardroom, CEO leadership meeting, MBA classroom
+master-communication-digitale  |  Communication Digitale  |  digital marketing, social media analytics, content strategy, laptop
+master-transport-logistique  |  Transport et Logistique  |  cargo ship, freight transport, trucks highway, airport cargo
+master-management-projets  |  Management des projets  |  project management, kanban board, team planning, gantt chart
+master-informatique  |  Informatique  |  data center servers, cybersecurity, artificial intelligence, software engineering
+master-developpement-durable  |  Développement Durable  |  renewable energy, solar panels, wind turbines, sustainability, green business
+master-intelligence-economique  |  Intelligence Économique  |  data analysis, business intelligence dashboard, competitive intelligence, research
+master-management-qualite  |  Management de la Qualité  |  quality control, quality assurance inspection, certification, process improvement

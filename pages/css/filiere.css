@@ -18,11 +18,11 @@
 .fil-bloc h2{ margin: 0 0 12px; color: var(--bleu-nuit); font-size: 1.25rem; }
 .fil-bloc h2::after{ display: none; }
 .fil-bloc p{ margin: 0 0 10px; line-height: 1.65; color: #333; }
-.fil-infos{ list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
+.fil-infos{ list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: 10px; }
 .fil-infos li{ background: var(--fond-clair); border-radius: 10px; padding: 10px 14px; display: flex; flex-direction: column; gap: 2px; font-size: .92rem; }
 .fil-infos strong{ color: var(--bleu); font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; }
 .fil-infos a{ color: var(--bleu); font-weight: 600; }
-.fil-liste{ margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 8px 22px; }
+.fil-liste{ margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 8px 22px; }
 .fil-liste li{ position: relative; padding-left: 22px; line-height: 1.5; color: #333; }
 .fil-liste li::before{ content: "•"; position: absolute; left: 4px; color: var(--rouge); font-weight: 700; }
 .fil-liste--check li::before{ content: "✓"; left: 0; }

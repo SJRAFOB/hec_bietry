@@ -25,10 +25,11 @@
     <header>
         <div class="prem">
             <span>Envie de nous rejoindre ?</span>
-            <a href="admissions.html">Déposer ma candidature</a>
+            <a href="admissions.html#candidature">Déposer ma candidature</a>
+            <span class="prem__tel">· <a href="tel:+2250709746755">07 09 74 67 55</a></span>
         </div>
 
-        <nav>
+        <nav aria-label="Navigation principale">
             <p class="logo">
                 <a href="../../index.html">
                     <img src="../../media/logo-hec-bietry.webp" alt="HEC Business School Biétry, retour à l'accueil">
@@ -44,14 +45,26 @@
                 <ul>
                     <li><a href="uni.html">L'université</a></li>
                     <li><a href="campus.html">Campus</a></li>
-                    <li><a href="formation.html">Formation</a></li>
+                    <li class="deroulant"><a href="formation.html">Formation</a><button class="sous-bascule" type="button" aria-expanded="false" aria-controls="sous-formation" aria-label="Afficher les formations">▾</button>
+                        <ul class="sous-menu" id="sous-formation">
+                            <li><a href="filiere-licence-finance-comptabilite.html">Licence Finance et Comptabilité</a></li>
+                            <li><a href="filiere-licence-informatique.html">Licence Informatique</a></li>
+                            <li><a href="filiere-licence-marketing.html">Licence Marketing</a></li>
+                            <li><a href="filiere-master-finance.html">Master Finance</a></li>
+                            <li><a href="filiere-mba.html">MBA</a></li>
+                            <li><a href="filiere-doctorat.html">Doctorat (PhD)</a></li>
+                            <li class="sous-tout"><a href="formation.html">Toutes les formations →</a></li>
+                        </ul>
+                    </li>
                     <li><a href="admissions.html">Admissions</a></li>
-                    <li><a href="blog.html">Blog</a></li>
+                    <li class="actif"><a href="blog.html" aria-current="page">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>
 
             <div class="log">
-                <a href="connexion.html"><img src="../../media/avatar.jpg" alt="Se connecter" height="50" width="50"></a>
+                <a class="nav-postuler" href="admissions.html#candidature">Postuler</a>
+                <a class="log__avatar" href="connexion.html" title="Se connecter"><img src="../../media/avatar.jpg" alt="Se connecter" height="50" width="50"></a>
             </div>
         </nav>
     </header>
@@ -413,8 +426,14 @@
             <div class="pied__marque">
                 <img src="../../media/logo-hec-bietry.webp" alt="HEC Business School Biétry">
                 <p>HEC Business School<br>Abidjan Biétry, Côte d'Ivoire</p>
+                <p class="pied__texte">Une école de commerce, de management et de finance au cœur d'Abidjan.</p>
+                <p class="pied__reseaux">
+                    <a href="https://www.instagram.com/hec.bietry/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.facebook.com/hecabidjanci" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.tiktok.com/@hec.bietry" target="_blank" rel="noopener">TikTok</a>
+                </p>
             </div>
-            <nav class="pied__liens" aria-label="Liens du pied de page">
+            <nav class="pied__liens" aria-label="Navigation du pied de page">
                 <h2>Navigation</h2>
                 <ul>
                     <li><a href="../../index.html">Accueil</a></li>
@@ -426,15 +445,30 @@
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
+            <nav class="pied__liens" aria-label="Formations">
+                <h2>Formations</h2>
+                <ul>
+                    <li><a href="filiere-licence-finance-comptabilite.html">Licence Finance et Comptabilité</a></li>
+                    <li><a href="filiere-licence-informatique.html">Licence Informatique</a></li>
+                    <li><a href="filiere-licence-marketing.html">Licence Marketing</a></li>
+                    <li><a href="filiere-master-finance.html">Master Finance</a></li>
+                    <li><a href="filiere-mba.html">MBA</a></li>
+                    <li><a href="filiere-doctorat.html">Doctorat (PhD)</a></li>
+                    <li><a href="formation.html"><strong>Toutes les formations →</strong></a></li>
+                </ul>
+            </nav>
             <div class="pied__contact">
                 <h2>Contact</h2>
                 <p>Rue du canal, Biétry<br>Non loin de la Pharmacie Perusia<br>Abidjan, Côte d'Ivoire</p>
                 <p><a href="tel:+2252721353553">(+225) 27 21 35 35 53</a><br><a href="tel:+2250709746755">(+225) 07 09 74 67 55</a></p>
                 <p><a href="mailto:contact@hecabidjan.ci">contact@hecabidjan.ci</a></p>
-                <p class="pied__social"><a href="https://www.instagram.com/hec.bietry/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/hecabidjanci" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@hec.bietry" target="_blank" rel="noopener">TikTok</a></p>
+                <p class="pied__horaires"><strong>Horaires</strong><br>Lundi au vendredi, 8h – 15h<br><small>Pauses : 10h (30 min) et 12h – 13h</small></p>
             </div>
         </div>
-        <p class="pied__copy">&copy; 2026 HEC Business School. Tous droits réservés. · Site réalisé par <a href="https://sjrafob.github.io" target="_blank" rel="noopener">SJRAFOB</a></p>
+        <div class="pied__bas">
+            <p class="pied__copy">&copy; 2026 HEC Business School. Tous droits réservés. · Site réalisé par <a href="https://sjrafob.github.io" target="_blank" rel="noopener">SJRAFOB</a></p>
+            <a class="pied__haut" href="#" aria-label="Revenir en haut de la page">↑ Haut de page</a>
+        </div>
         <a class="whatsapp" href="https://wa.me/2250709746755?text=Bonjour%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20HEC%20Bi%C3%A9try." target="_blank" rel="noopener" aria-label="Discuter sur WhatsApp"><span aria-hidden="true">💬</span> WhatsApp</a>
     </footer>
 </body>

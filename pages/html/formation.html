@@ -25,10 +25,11 @@
     <header>
         <div class="prem">
             <span>Envie de nous rejoindre ?</span>
-            <a href="admissions.html">Déposer ma candidature</a>
+            <a href="admissions.html#candidature">Déposer ma candidature</a>
+            <span class="prem__tel">· <a href="tel:+2250709746755">07 09 74 67 55</a></span>
         </div>
 
-        <nav>
+        <nav aria-label="Navigation principale">
             <p class="logo">
                 <a href="../../index.html">
                     <img src="../../media/logo-hec-bietry.webp" alt="HEC Business School Biétry, retour à l'accueil">
@@ -44,14 +45,26 @@
                 <ul>
                     <li><a href="uni.html">L'université</a></li>
                     <li><a href="campus.html">Campus</a></li>
-                    <li><a href="formation.html">Formation</a></li>
+                    <li class="actif deroulant"><a href="formation.html" aria-current="page">Formation</a><button class="sous-bascule" type="button" aria-expanded="false" aria-controls="sous-formation" aria-label="Afficher les formations">▾</button>
+                        <ul class="sous-menu" id="sous-formation">
+                            <li><a href="filiere-licence-finance-comptabilite.html">Licence Finance et Comptabilité</a></li>
+                            <li><a href="filiere-licence-informatique.html">Licence Informatique</a></li>
+                            <li><a href="filiere-licence-marketing.html">Licence Marketing</a></li>
+                            <li><a href="filiere-master-finance.html">Master Finance</a></li>
+                            <li><a href="filiere-mba.html">MBA</a></li>
+                            <li><a href="filiere-doctorat.html">Doctorat (PhD)</a></li>
+                            <li class="sous-tout"><a href="formation.html">Toutes les formations →</a></li>
+                        </ul>
+                    </li>
                     <li><a href="admissions.html">Admissions</a></li>
                     <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>
 
             <div class="log">
-                <a href="connexion.html"><img src="../../media/avatar.jpg" alt="Se connecter" height="50" width="50"></a>
+                <a class="nav-postuler" href="admissions.html#candidature">Postuler</a>
+                <a class="log__avatar" href="connexion.html" title="Se connecter"><img src="../../media/avatar.jpg" alt="Se connecter" height="50" width="50"></a>
             </div>
         </nav>
     </header>
@@ -210,7 +223,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Finance et Comptabilité">
+                            <img src="../../media/filieres/licence-finance-comptabilite.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Finance et Comptabilité" loading="lazy">
                             <h2>Finance et Comptabilité</h2>
                         </div>
                         <div class="card-back">
@@ -225,7 +238,7 @@
                     <div class="card-inner">
                         <div class="card-front">
 
-                            <img src="../../media/marketing.webp" alt="Illustration de la formation : Marketing">
+                            <img src="../../media/filieres/licence-marketing.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1533750349088-cd871a92f312?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Marketing" loading="lazy">
                             <h2>Marketing</h2>
 
                         </div>
@@ -241,7 +254,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/gestion-patrimoine.webp" alt="Illustration de la formation : Gestion du Patrimoine, Assurance, Banque">
+                            <img src="../../media/filieres/licence-gestion-patrimoine.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1758519289074-9de36003622b?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Gestion du Patrimoine, Assurance, Banque" loading="lazy">
                             <h2>Gestion du Patrimoine, Assurance, Banque</h2>
 
                         </div>
@@ -257,7 +270,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/marketing-international.webp" alt="Illustration de la formation : Marketing International">
+                            <img src="../../media/filieres/licence-marketing-international.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1650526087824-163941841b52?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Marketing International" loading="lazy">
                             <h2>Marketing International</h2>
 
                         </div>
@@ -273,7 +286,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/ressources-humaines.webp" alt="Illustration de la formation : Ressources Humaines">
+                            <img src="../../media/filieres/licence-ressources-humaines.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1686771416282-3888ddaf249b?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Ressources Humaines" loading="lazy">
                             <h2>Ressources Humaines</h2>
 
                         </div>
@@ -289,7 +302,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/logistique.webp" alt="Illustration de la formation : Logistique">
+                            <img src="../../media/filieres/licence-logistique.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1759826350352-c5b0b77729bd?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Logistique" loading="lazy">
                             <h2>Logistique</h2>
 
                         </div>
@@ -305,7 +318,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/droit-affaires.webp" alt="Illustration de la formation : Droit Des Affaires">
+                            <img src="../../media/filieres/licence-droit-affaires.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1774898988393-5c752e4d55e9?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Droit Des Affaires" loading="lazy">
                             <h2>Droit Des Affaires</h2>
 
                         </div>
@@ -321,7 +334,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/communication-digitale.webp" alt="Illustration de la formation : Communication Digitale">
+                            <img src="../../media/filieres/licence-communication-digitale.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1690883793939-f8cca2f28ee0?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Communication Digitale" loading="lazy">
                             <h2>Communication Digitale</h2>
 
                         </div>
@@ -337,7 +350,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/administration-affaires.webp" alt="Illustration de la formation : Administration des Affaires">
+                            <img src="../../media/filieres/licence-administration-affaires.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Administration des Affaires" loading="lazy">
                             <h2>Administration des Affaires</h2>
 
                         </div>
@@ -353,7 +366,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/numerique-multimedia.webp" alt="Illustration de la formation : Techniques Numériques et Multimédia">
+                            <img src="../../media/filieres/licence-numerique-multimedia.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1572044162444-ad60f128bdea?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Techniques Numériques et Multimédia" loading="lazy">
                             <h2>Techniques Numériques et Multimédia</h2>
 
                         </div>
@@ -369,7 +382,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/informatique.webp" alt="Illustration de la formation : Informatique">
+                            <img src="../../media/filieres/licence-informatique.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Informatique" loading="lazy">
                             <h2>Informatique</h2>
 
                         </div>
@@ -413,7 +426,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Finance">
+                            <img src="../../media/filieres/master-finance.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Finance" loading="lazy">
                             <h2>Finance </h2>
                         </div>
                         <div class="card-back">
@@ -428,7 +441,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Audit et controle de gestion">
+                            <img src="../../media/filieres/master-audit-controle-gestion.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1711097383282-28097ae16b1d?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Audit et controle de gestion" loading="lazy">
                             <h2>Audit et controle de gestion</h2>
                         </div>
                         <div class="card-back">
@@ -443,7 +456,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Marketing Management">
+                            <img src="../../media/filieres/master-marketing-management.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Marketing Management" loading="lazy">
                             <h2>Marketing Management</h2>
                         </div>
                         <div class="card-back">
@@ -458,7 +471,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Gestion des ressources humaines">
+                            <img src="../../media/filieres/master-gestion-rh.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1765020553552-6286dde23660?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Gestion des ressources humaines" loading="lazy">
                             <h2>Gestion des ressources humaines</h2>
                         </div>
                         <div class="card-back">
@@ -473,7 +486,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Droit des affaires et Fiscalité">
+                            <img src="../../media/filieres/master-droit-affaires-fiscalite.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1554224155-cfa08c2a758f?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Droit des affaires et Fiscalité" loading="lazy">
                             <h2>Droit des affaires et Fiscalité</h2>
                         </div>
                         <div class="card-back">
@@ -488,7 +501,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Management et Administration des affaires">
+                            <img src="../../media/filieres/master-management-administration-affaires.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1573167507387-6b4b98cb7c13?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Management et Administration des affaires" loading="lazy">
                             <h2>Management et Administration des affaires</h2>
                         </div>
                         <div class="card-back">
@@ -503,7 +516,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Communication Digitale">
+                            <img src="../../media/filieres/master-communication-digitale.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1611926653458-09294b3142bf?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Communication Digitale" loading="lazy">
                             <h2>Communication Digitale</h2>
                         </div>
                         <div class="card-back">
@@ -518,7 +531,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Transport et Logistique">
+                            <img src="../../media/filieres/master-transport-logistique.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1578575437130-527eed3abbec?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Transport et Logistique" loading="lazy">
                             <h2>Transport et Logistique</h2>
                         </div>
                         <div class="card-back">
@@ -533,7 +546,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Management des projets">
+                            <img src="../../media/filieres/master-management-projets.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1503551723145-6c040742065b-v2?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Management des projets" loading="lazy">
                             <h2>Management des projets</h2>
                         </div>
                         <div class="card-back">
@@ -548,7 +561,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Informatique">
+                            <img src="../../media/filieres/master-informatique.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1772235231771-f17980e811e4?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Informatique" loading="lazy">
                             <h2>Informatique </h2>
                         </div>
                         <div class="card-back">
@@ -563,7 +576,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Développement Durable">
+                            <img src="../../media/filieres/master-developpement-durable.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1762381157076-4872b31961e0?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Développement Durable" loading="lazy">
                             <h2>Développement Durable</h2>
                         </div>
                         <div class="card-back">
@@ -578,7 +591,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Intelligence Économique">
+                            <img src="../../media/filieres/master-intelligence-economique.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Intelligence Économique" loading="lazy">
                             <h2>Intelligence Économique</h2>
                         </div>
                         <div class="card-back">
@@ -593,7 +606,7 @@
                     <div class="card-inner">
                         <div class="card-front">
                         
-                            <img src="../../media/programme-generique.webp" alt="Illustration de la formation : Management de la Qualité">
+                            <img src="../../media/filieres/master-management-qualite.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1748256086767-8974ee677f77?ixlib=rb-4.1.0&w=800&h=500&fit=crop&q=75&auto=format'" alt="Management de la Qualité" loading="lazy">
                             <h2>Management de la Qualité</h2>
                         </div>
                         <div class="card-back">
@@ -627,8 +640,14 @@
             <div class="pied__marque">
                 <img src="../../media/logo-hec-bietry.webp" alt="HEC Business School Biétry">
                 <p>HEC Business School<br>Abidjan Biétry, Côte d'Ivoire</p>
+                <p class="pied__texte">Une école de commerce, de management et de finance au cœur d'Abidjan.</p>
+                <p class="pied__reseaux">
+                    <a href="https://www.instagram.com/hec.bietry/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.facebook.com/hecabidjanci" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.tiktok.com/@hec.bietry" target="_blank" rel="noopener">TikTok</a>
+                </p>
             </div>
-            <nav class="pied__liens" aria-label="Liens du pied de page">
+            <nav class="pied__liens" aria-label="Navigation du pied de page">
                 <h2>Navigation</h2>
                 <ul>
                     <li><a href="../../index.html">Accueil</a></li>
@@ -640,15 +659,30 @@
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
+            <nav class="pied__liens" aria-label="Formations">
+                <h2>Formations</h2>
+                <ul>
+                    <li><a href="filiere-licence-finance-comptabilite.html">Licence Finance et Comptabilité</a></li>
+                    <li><a href="filiere-licence-informatique.html">Licence Informatique</a></li>
+                    <li><a href="filiere-licence-marketing.html">Licence Marketing</a></li>
+                    <li><a href="filiere-master-finance.html">Master Finance</a></li>
+                    <li><a href="filiere-mba.html">MBA</a></li>
+                    <li><a href="filiere-doctorat.html">Doctorat (PhD)</a></li>
+                    <li><a href="formation.html"><strong>Toutes les formations →</strong></a></li>
+                </ul>
+            </nav>
             <div class="pied__contact">
                 <h2>Contact</h2>
                 <p>Rue du canal, Biétry<br>Non loin de la Pharmacie Perusia<br>Abidjan, Côte d'Ivoire</p>
                 <p><a href="tel:+2252721353553">(+225) 27 21 35 35 53</a><br><a href="tel:+2250709746755">(+225) 07 09 74 67 55</a></p>
                 <p><a href="mailto:contact@hecabidjan.ci">contact@hecabidjan.ci</a></p>
-                <p class="pied__social"><a href="https://www.instagram.com/hec.bietry/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/hecabidjanci" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.tiktok.com/@hec.bietry" target="_blank" rel="noopener">TikTok</a></p>
+                <p class="pied__horaires"><strong>Horaires</strong><br>Lundi au vendredi, 8h – 15h<br><small>Pauses : 10h (30 min) et 12h – 13h</small></p>
             </div>
         </div>
-        <p class="pied__copy">&copy; 2026 HEC Business School. Tous droits réservés. · Site réalisé par <a href="https://sjrafob.github.io" target="_blank" rel="noopener">SJRAFOB</a></p>
+        <div class="pied__bas">
+            <p class="pied__copy">&copy; 2026 HEC Business School. Tous droits réservés. · Site réalisé par <a href="https://sjrafob.github.io" target="_blank" rel="noopener">SJRAFOB</a></p>
+            <a class="pied__haut" href="#" aria-label="Revenir en haut de la page">↑ Haut de page</a>
+        </div>
         <a class="whatsapp" href="https://wa.me/2250709746755?text=Bonjour%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20HEC%20Bi%C3%A9try." target="_blank" rel="noopener" aria-label="Discuter sur WhatsApp"><span aria-hidden="true">💬</span> WhatsApp</a>
     </footer>
 

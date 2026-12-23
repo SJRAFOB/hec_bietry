@@ -213,6 +213,9 @@ table {
 .programs > p{ margin: 0 0 26px; color: #2b3a55; font-size: 1em; }
 .program-list{ display: grid; grid-template-columns: 1fr; gap: 24px; }
 .program-list .program-item{
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
     padding: 22px;
     border-top: 5px solid var(--bleu);
     border-radius: 18px;
